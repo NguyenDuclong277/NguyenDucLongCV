@@ -3,119 +3,396 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nguyễn Đức Long - CV</title>
-    <link rel="stylesheet" href="style1.css">
+    <meta name="description" content="CV cá nhân của Nguyễn Đức Long - Sinh viên ngành Công Nghệ Thông Tin, Đại học Bình Dương.">
+    <title>Nguyễn Đức Long | CV - Công Nghệ Thông Tin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style1.css">
 </head>
 <body>
 
-<header>
-    <h1>Nguyễn Đức Long - CV</h1>    
+<header class="navbar" id="navbar">
+    <div class="nav-inner">
+        <a href="#home" class="brand" aria-label="Về đầu trang">
+            <span class="brand-mark">NĐL</span>
+            <span class="brand-name">Nguyễn Đức Long</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Điều hướng chính">
+            <a href="#home" class="active" data-i18n="nav.home">Giới thiệu</a>
+            <a href="#skills" data-i18n="nav.skills">Kỹ năng</a>
+            <a href="#projects" data-i18n="nav.projects">Dự án</a>
+            <a href="#education" data-i18n="nav.education">Học vấn</a>
+            <a href="#goals" data-i18n="nav.goals">Mục tiêu</a>
+            <a href="#contact" data-i18n="nav.contact">Liên hệ</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button type="button" class="btn-icon-text" id="langToggle" onclick="toggleLanguage()" aria-label="Chuyển đổi ngôn ngữ">
+                <i class="fa-solid fa-globe"></i>
+                <span id="langLabel">EN</span>
+            </button>
+            <button type="button" class="btn-icon-text btn-print" onclick="window.print()" aria-label="In hoặc xuất PDF">
+                <i class="fa-solid fa-file-pdf"></i>
+                <span data-i18n="nav.pdf">PDF</span>
+            </button>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="navLinks">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </div>
 </header>
 
-<nav>
-    <a href="#home">GIỚI THIỆU</a>
-    <a href="#skills">KỸ NĂNG</a>
-    <a href="#hobbies">SỞ THÍCH</a>
-    <a href="#education">HỌC VẤN</a>
-    <a href="#goals">MỤC TIÊU</a>
-    <a href="#contact">LIÊN HỆ</a>
-    <button onclick="toggleLanguage()">VN / ENG</button>
-</nav>
-
-<div class="container">
-    <section id="home">
-        <h2>Giới thiệu</h2>
-        <img src="anh123.jpg" alt="Avatar" class="avatar">
-        <p><i class="fa-solid fa-user"></i> Họ và tên: Nguyễn Đức Long</p>
-        <p><i class="fa-solid fa-id-card"></i> MSSV: 23050079</p>
-        <p><i class="fa-solid fa-envelope"></i> Email: 23050079@student.bdu.edu.vn</p>
-        <p><i class="fa-solid fa-phone"></i> SDT: 0357602169</p>
-        <p><i class="fa-solid fa-map-marker-alt"></i> Địa chỉ: TP. Thủ Dầu Một, Bình Dương</p>
-    </section>
-
-    <hr class="divider">
-
-    <section id="skills">
-        <h2>Kỹ năng</h2>
-        <div class="skill">
-            <p>Biết và sử dụng được máy tính</p>
-            <div class="progress-bar"><div class="progress" style="width: 70%;">70%</div></div>
+<main class="container">
+    <!-- Hero / Introduction -->
+    <section id="home" class="card hero">
+        <div class="hero-media">
+            <img src="anh123.jpg" alt="Ảnh chân dung Nguyễn Đức Long" class="avatar">
         </div>
-        <div class="skill">
-            <p>Thành thạo Microsoft Office</p>
-            <div class="progress-bar"><div class="progress" style="width: 60%;">60%</div></div>
-        </div>
-        <div class="skill">
-            <p>Biết lập trình C#, Python, C++</p>
-            <div class="progress-bar"><div class="progress" style="width: 50%;">50%</div></div>
-        </div>
-        <div class="skill">
-            <p>Hiểu về cấu trúc dữ liệu</p>
-            <div class="progress-bar"><div class="progress" style="width: 60%;">60%</div></div>
-        </div>
-    </section>
+        <div class="hero-content">
+            <div class="status-badge">
+                <span class="status-dot"></span>
+                <span data-i18n="hero.status">Sẵn sàng thực tập CNTT</span>
+            </div>
+            <h1 class="hero-name">Nguyễn Đức Long</h1>
+            <p class="hero-role" data-i18n="hero.role">Sinh viên Công Nghệ Thông Tin &bull; Đại học Bình Dương</p>
+            <p class="hero-summary" data-i18n="hero.summary">
+                Sinh viên năm 3 ngành Công Nghệ Thông Tin với nền tảng lập trình (C#, Python, C++), tư duy cấu trúc dữ liệu và tinh thần chủ động học hỏi qua các dự án thực tế. Mong muốn tìm cơ hội thực tập để đóng góp và phát triển trong môi trường chuyên nghiệp.
+            </p>
 
-    <hr class="divider">
+            <div class="contact-chips">
+                <a href="mailto:23050079@student.bdu.edu.vn" class="chip" title="Gửi email">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>23050079@student.bdu.edu.vn</span>
+                </a>
+                <button type="button" class="chip chip-action" id="copyEmailBtn" onclick="copyEmail()" title="Sao chép email">
+                    <i class="fa-regular fa-copy"></i>
+                    <span data-i18n="hero.copyEmail">Sao chép email</span>
+                </button>
+                <span class="chip" title="Số điện thoại được ẩn một phần để bảo vệ quyền riêng tư">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>0357 ••• 169</span>
+                </span>
+                <span class="chip">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span data-i18n="hero.location">TP. Thủ Dầu Một, Bình Dương</span>
+                </span>
+                <a href="https://github.com/NguyenDuclong277" target="_blank" rel="noopener noreferrer" class="chip">
+                    <i class="fa-brands fa-github"></i>
+                    <span>github.com/NguyenDuclong277</span>
+                </a>
+            </div>
 
-    <section id="hobbies" class="hobbies">
-        <h2>Sở Thích</h2>
-        <div class="hobby-list">
-            <div class="hobby-item"><i class="fa-solid fa-gamepad"></i><p>Chơi Game</p></div>
-            <div class="hobby-item"><i class="fa-solid fa-music"></i><p>Nghe Nhạc</p></div>
-            <div class="hobby-item"><i class="fa-solid fa-futbol"></i><p>Thể Thao</p></div>
-            <div class="hobby-item"><i class="fa-solid fa-plane"></i><p>Du Lịch</p></div>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span data-i18n="hero.ctaContact">Liên hệ với tôi</span>
+                </a>
+                <button type="button" class="btn btn-secondary" onclick="window.print()">
+                    <i class="fa-solid fa-download"></i>
+                    <span data-i18n="hero.ctaPdf">In / Lưu CV (PDF)</span>
+                </button>
+            </div>
         </div>
     </section>
 
-    <hr class="divider">
+    <!-- Skills -->
+    <section id="skills" class="card">
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fa-solid fa-code"></i>
+                <span data-i18n="skills.title">Kỹ Năng</span>
+            </h2>
+            <p class="section-subtitle" data-i18n="skills.subtitle">Nền tảng kỹ thuật và công cụ hỗ trợ học tập, triển khai dự án phần mềm.</p>
+        </div>
 
-    <section id="education">
-        <h2>📚 Học Vấn</h2>
+        <div class="skills-grid">
+            <div class="skill-group">
+                <h3><i class="fa-solid fa-terminal"></i> <span data-i18n="skills.groupProgramming">Ngôn ngữ lập trình</span></h3>
+
+                <div class="skill-item">
+                    <div class="skill-meta">
+                        <span data-i18n="skills.langs">Lập trình C#, Python, C++</span>
+                        <span class="skill-level" data-i18n="skills.levelBasicMid">Cơ bản – Khá</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="60%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-meta">
+                        <span data-i18n="skills.web">Phát triển Web (HTML, CSS, JavaScript)</span>
+                        <span class="skill-level" data-i18n="skills.levelBasicMid">Cơ bản – Khá</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="65%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-group">
+                <h3><i class="fa-solid fa-layer-group"></i> <span data-i18n="skills.groupFoundation">Kiến thức nền tảng</span></h3>
+
+                <div class="skill-item">
+                    <div class="skill-meta">
+                        <span data-i18n="skills.dsa">Cấu trúc dữ liệu &amp; Tư duy giải thuật</span>
+                        <span class="skill-level" data-i18n="skills.levelMid">Khá</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="65%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-meta">
+                        <span data-i18n="skills.tools">Quản lý mã nguồn (Git / GitHub)</span>
+                        <span class="skill-level" data-i18n="skills.levelBasic">Cơ bản</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="55%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="skill-tags-row">
+            <span class="skill-group-label" data-i18n="skills.groupOther">Công cụ &amp; Kỹ năng bổ trợ:</span>
+            <span class="tag"><i class="fa-solid fa-file-word"></i> Microsoft Office</span>
+            <span class="tag"><i class="fa-solid fa-laptop-code"></i> <span data-i18n="skills.tagIt">Sử dụng máy tính &amp; môi trường dev</span></span>
+            <span class="tag"><i class="fa-solid fa-users"></i> <span data-i18n="skills.tagTeam">Làm việc nhóm</span></span>
+            <span class="tag"><i class="fa-solid fa-magnifying-glass"></i> <span data-i18n="skills.tagLearn">Tự học &amp; nghiên cứu</span></span>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="card">
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fa-solid fa-folder-open"></i>
+                <span data-i18n="projects.title">Dự Án Tiêu Biểu</span>
+            </h2>
+            <p class="section-subtitle" data-i18n="projects.subtitle">Một số dự án học tập và cá nhân đã thực hiện trong quá trình học tập.</p>
+        </div>
+
+        <div class="projects-grid">
+            <article class="project-card">
+                <div class="project-top">
+                    <span class="project-icon"><i class="fa-solid fa-car-side"></i></span>
+                    <span class="project-badge" data-i18n="projects.p1Badge">Dự án nổi bật</span>
+                </div>
+                <h3 data-i18n="projects.p1Title">Dự án Xe Chung (Ride-Sharing)</h3>
+                <p data-i18n="projects.p1Desc">
+                    Xây dựng ý tưởng và triển khai mô hình ứng dụng đi xe chung, giúp kết nối người có cùng lộ trình di chuyển nhằm tiết kiệm chi phí và tối ưu phương tiện. Tập trung thiết kế luồng người dùng rõ ràng, quản lý thông tin chuyến đi và giao diện dễ sử dụng.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">Web App</span>
+                    <span class="tech-tag">UI / UX</span>
+                    <span class="tech-tag" data-i18n="projects.p1Tag3">Quản lý chuyến đi</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/NguyenDuclong277" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i> <span data-i18n="projects.viewGithub">Xem trên GitHub</span>
+                    </a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-top">
+                    <span class="project-icon"><i class="fa-solid fa-id-card-clip"></i></span>
+                    <span class="project-badge project-badge-neutral" data-i18n="projects.p2Badge">Cá nhân</span>
+                </div>
+                <h3 data-i18n="projects.p2Title">Trang CV Cá Nhân Song Ngữ</h3>
+                <p data-i18n="projects.p2Desc">
+                    Thiết kế và phát triển trang CV trực tuyến hỗ trợ chuyển đổi ngôn ngữ Việt – Anh, hiển thị tương thích trên máy tính và điện thoại (responsive), tích hợp hiệu ứng cuộn mượt và chế độ xuất PDF chuẩn A4 phục vụ ứng tuyển.
+                </p>
+                <div class="project-tech">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Responsive</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/NguyenDuclong277" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i> <span data-i18n="projects.viewSource">Mã nguồn</span>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="card">
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span data-i18n="edu.title">Học Vấn</span>
+            </h2>
+        </div>
+
         <div class="timeline">
             <div class="timeline-item">
-                <div class="timeline-date">2020 - 2023</div>
+                <div class="timeline-date" data-i18n="edu.bduDate">2023 – Hiện tại</div>
                 <div class="timeline-content">
-                    <h3>Trường THPT Lê Thị Pha</h3>
-                    <p>Tốt nghiệp THPT với xếp loại khá</p>
+                    <h3 data-i18n="edu.bduName">Đại học Bình Dương</h3>
+                    <p class="timeline-degree" data-i18n="edu.bduMajor">Chuyên ngành: Công Nghệ Thông Tin</p>
+                    <p class="timeline-desc" data-i18n="edu.bduDesc">Tập trung vào nền tảng lập trình (C#, Python, C++), cấu trúc dữ liệu, phát triển web và các đồ án môn học.</p>
                 </div>
             </div>
             <div class="timeline-item">
-                <div class="timeline-date">2023 - Hiện tại</div>
+                <div class="timeline-date">2020 – 2023</div>
                 <div class="timeline-content">
-                    <h3>Đại học Bình Dương</h3>
-                    <p>Ngành: Công Nghệ Thông Tin</p>
+                    <h3 data-i18n="edu.hsName">Trường THPT Lê Thị Pha</h3>
+                    <p class="timeline-degree" data-i18n="edu.hsDesc">Tốt nghiệp Trung học Phổ thông — Xếp loại Khá</p>
                 </div>
             </div>
         </div>
+
         <div class="map-container">
-            <h2>Trường Đại học Bình Dương trên bản đồ</h2>
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.6502560000536!2d106.66144937451972!3d10.989749555223753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3174d1be2495c19d%3A0xafd977d94466ffc2!2zxJDhuqFpIGjhu41jIELDrG5oIETGsMahbmc!5e0!3m2!1svi!2s!4v1743456683921!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <h3 class="map-title">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <span data-i18n="edu.mapTitle">Vị trí Trường Đại học Bình Dương</span>
+            </h3>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.6502560000536!2d106.66144937451972!3d10.989749555223753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3174d1be2495c19d%3A0xafd977d94466ffc2!2zxJDhuqFpIGjhu41jIELDrG5oIETGsMahbmc!5e0!3m2!1svi!2s!4v1743456683921!5m2!1svi!2s"
+                title="Bản đồ Trường Đại học Bình Dương"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+            </iframe>
         </div>
     </section>
 
-    <hr class="divider">
+    <!-- Goals & Hobbies -->
+    <div class="two-col-section">
+        <section id="goals" class="card">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-bullseye"></i>
+                    <span data-i18n="goals.title">Mục Tiêu</span>
+                </h2>
+            </div>
 
-    <section id="goals">
-        <h2>Mục Tiêu</h2>
-        <p>Hoàn thiện các kỹ năng còn thiếu và học hỏi nhiều hơn.</p>
-        <p>Tìm được môi trường làm việc chuyên nghiệp, tận dụng hết kỹ năng.</p>
+            <div class="goal-container">
+                <div class="goal-card">
+                    <div class="goal-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <div>
+                        <h3 data-i18n="goals.shortTitle">Ngắn hạn</h3>
+                        <p data-i18n="goals.shortDesc">Hoàn thiện các kỹ năng chuyên môn còn thiếu, học hỏi quy trình phát triển phần mềm thực tế trong vị trí thực tập sinh.</p>
+                    </div>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <div>
+                        <h3 data-i18n="goals.longTitle">Dài hạn</h3>
+                        <p data-i18n="goals.longDesc">Làm việc trong môi trường chuyên nghiệp, phát huy tối đa năng lực để đóng góp vào các sản phẩm công nghệ có giá trị.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="hobbies" class="card">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-heart"></i>
+                    <span data-i18n="hobbies.title">Sở Thích</span>
+                </h2>
+            </div>
+
+            <div class="hobby-list">
+                <div class="hobby-item">
+                    <i class="fa-solid fa-gamepad"></i>
+                    <p data-i18n="hobbies.game">Chơi Game</p>
+                </div>
+                <div class="hobby-item">
+                    <i class="fa-solid fa-music"></i>
+                    <p data-i18n="hobbies.music">Nghe Nhạc</p>
+                </div>
+                <div class="hobby-item">
+                    <i class="fa-solid fa-futbol"></i>
+                    <p data-i18n="hobbies.sport">Thể Thao</p>
+                </div>
+                <div class="hobby-item">
+                    <i class="fa-solid fa-plane"></i>
+                    <p data-i18n="hobbies.travel">Du Lịch</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact -->
+    <section id="contact" class="card contact-section">
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fa-solid fa-envelope-open-text"></i>
+                <span data-i18n="contact.title">Liên Hệ</span>
+            </h2>
+            <p class="section-subtitle" data-i18n="contact.subtitle">Rất mong được trao đổi về cơ hội thực tập hoặc hợp tác dự án.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="contact-info-item">
+                    <span class="info-icon"><i class="fa-solid fa-envelope"></i></span>
+                    <div>
+                        <strong data-i18n="contact.emailLabel">Email</strong>
+                        <a href="mailto:23050079@student.bdu.edu.vn">23050079@student.bdu.edu.vn</a>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <span class="info-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                    <div>
+                        <strong data-i18n="contact.phoneLabel">Điện thoại &amp; Quyền riêng tư</strong>
+                        <p data-i18n="contact.phoneNote">0357 ••• 169 (số đầy đủ được cung cấp khi trao đổi qua email / phỏng vấn).</p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <span class="info-icon"><i class="fa-brands fa-github"></i></span>
+                    <div>
+                        <strong>GitHub</strong>
+                        <a href="https://github.com/NguyenDuclong277" target="_blank" rel="noopener noreferrer">github.com/NguyenDuclong277</a>
+                    </div>
+                </div>
+            </div>
+
+            <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="senderName" data-i18n="contact.nameLabel">Họ và tên</label>
+                    <input type="text" id="senderName" name="name" placeholder="Nhập tên của bạn" data-i18n-placeholder="contact.namePlaceholder" required>
+                </div>
+                <div class="form-group">
+                    <label for="senderEmail" data-i18n="contact.senderEmailLabel">Email của bạn</label>
+                    <input type="email" id="senderEmail" name="email" placeholder="example@company.com" data-i18n-placeholder="contact.emailPlaceholder" required>
+                </div>
+                <div class="form-group">
+                    <label for="senderMessage" data-i18n="contact.msgLabel">Lời nhắn</label>
+                    <textarea id="senderMessage" name="message" rows="4" placeholder="Nội dung bạn muốn trao đổi..." data-i18n-placeholder="contact.msgPlaceholder" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span data-i18n="contact.sendBtn">Gửi Email</span>
+                </button>
+                <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </div>
     </section>
+</main>
 
-    <hr class="divider">
+<footer class="footer">
+    <div class="footer-inner">
+        <p>&copy; <span id="currentYear">2026</span> <strong>Nguyễn Đức Long</strong>. <span data-i18n="footer.rights">Được xây dựng với HTML, CSS &amp; JavaScript.</span></p>
+        <div class="footer-links">
+            <a href="https://github.com/NguyenDuclong277" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:23050079@student.bdu.edu.vn" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="#home" aria-label="Về đầu trang"><i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </div>
+</footer>
 
-    <section id="contact" class="contact-form">
-        <h2>Liên Hệ</h2>
-        <form action="mailto:23050079@student.bdu.edu.vn" method="post">
-            <input type="text" name="name" placeholder="Tên của bạn" required>
-            <input type="email" name="email" placeholder="Email của bạn" required>
-            <textarea name="message" placeholder="Tin nhắn của bạn" rows="4"></textarea>
-            <button type="submit">Gửi Email</button>
-        </form>
-    </section>
-</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
 
 <script src="script.js"></script>
-
 </body>
 </html>
