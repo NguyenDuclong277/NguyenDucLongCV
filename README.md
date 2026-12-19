@@ -1,23 +1,12 @@
-# Nguyễn Đức Long — Personal CV
+# Nguyễn Đức Long
 
-Trang CV cá nhân của **Nguyễn Đức Long** (Sinh viên Công Nghệ Thông Tin — Đại học Bình Dương), được thiết kế theo phong cách chuyên nghiệp, hiện đại và tối ưu cho nhà tuyển dụng (HR).
+Sinh viên năm 3 ngành **Công Nghệ Thông Tin** tại **Đại học Bình Dương**, có nền tảng về lập trình (C#, Python, C++), cấu trúc dữ liệu và phát triển web. Luôn chủ động học hỏi và rèn luyện kỹ năng thông qua các dự án học tập và cá nhân, với mục tiêu tìm kiếm cơ hội thực tập để đóng góp và phát triển trong môi trường làm việc chuyên nghiệp.
 
-## Tính năng chính
+## Thông tin chính
 
-- **Giao diện chuyên nghiệp & tối giản**: Bảng màu xanh navy / xanh dương hiện đại, font chữ `Be Vietnam Pro` hỗ trợ tiếng Việt rõ nét.
-- **Song ngữ Việt – Anh (VN / EN)**: Chuyển đổi toàn bộ nội dung trang bằng nút trên thanh điều hướng, tự động ghi nhớ qua `localStorage`.
-- **Responsive đa thiết bị**: Hiển thị gọn gàng trên máy tính, máy tính bảng và điện thoại (menu hamburger thu gọn).
-- **Xuất PDF chuẩn A4**: Hỗ trợ in hoặc lưu PDF đẹp mắt bằng nút **PDF** hoặc `Ctrl + P`.
-- **Tương tác mượt mà**: Thanh điều hướng sticky tự đánh dấu mục đang xem (scroll-spy), hiệu ứng thanh kỹ năng và timeline học vấn khi cuộn trang, nút sao chép email nhanh và form liên hệ kiểm tra dữ liệu đầu vào.
-- **Bảo vệ quyền riêng tư**: Ẩn MSSV khỏi trang công khai và che một phần số điện thoại (`0357 ••• 169`).
-
-## Cấu trúc tệp
-
-- `index.html` — Cấu trúc nội dung CV.
-- `style1.css` — Giao diện, responsive và CSS in ấn (`@media print`).
-- `script.js` — Logic song ngữ, hiệu ứng cuộn, sao chép email và xử lý form liên hệ.
-- `anh123.jpg` — Ảnh đại diện.
-
-## Cách xem trang
-
-Mở trực tiếp tệp `index.html` bằng trình duyệt bất kỳ (Chrome, Edge, Firefox, Safari) hoặc triển khai miễn phí lên GitHub Pages.
+- **Học vấn:** Công Nghệ Thông Tin — Đại học Bình Dương (2023 – Hiện tại)
+- **Địa điểm:** TP. Thủ Dầu Một, Bình Dương
+- **Email:** 23050079@student.bdu.edu.vn
+- **Điện thoại:** 0357 ••• 169 *(cung cấp đầy đủ khi trao đổi qua email / phỏng vấn)*
+- **GitHub:** https://github.com/NguyenDuclong277
+- **Dự án nổi bật:** Dự án Xe Chung (Ride-Sharing), Trang CV Cá Nhân Song Ngữ
